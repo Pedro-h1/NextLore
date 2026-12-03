@@ -1,4 +1,4 @@
-<div align="center">
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa<div align="center">
     <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:24143D,100:A25CED&text=🎮+NextLore&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=👾+Explore+o+Universo+dos+Games&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 </div>
 <div align="center">
