@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Versão estática de demonstração; a autenticação funcional está em login.php. -->
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Lore</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="fundo-card">
+    <!-- Marca do sistema no cabeçalho da tela de autenticação. -->
+    <header class="brand-page-header">
+        <a href="index.html" class="brand-logo" aria-label="NextLore - início">
+            <img src="img/Logotipo.webp" alt="NextLore">
+        </a>
+    </header>
+    <!-- Parte de visualização da página -->
+
+    <main>
+        <div class="login-card">
+
+
+            <form method="post" action="#">
+                <!-- form-group junta o label e o input -->
+                <div class="form-group">
+
+                    <label for="usuario"> Usuário</label>
+
+                    <input type="text" id="usuario" name="usuario" required autocomplete="username"
+                        placeholder="Seu usuário">
+
+
+                    <!-- formukário obrigatório do tipo texto, com o navegador ja dando indicios do usuario salvo -->
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" required autocomplete="current-password"
+                        placeholder="Sua senha">
+
+                </div>
+
+
+
+                <!-- botão de cadastrar -->
+
+                <button type="submit" class="btn-secundary">Entrar</button>
+            </form>
+
+        </div>
+    </main>
+
+
+</body>
+
+</html>

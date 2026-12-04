@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- Versão estática de demonstração; o cadastro funcional está em instalar.php. -->
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextLore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-cadastrar pagina-formulario">
+    <header class="page-header">
+        <!-- Logotipo compartilhado do NextLore. -->
+        <a href="index.html" class="brand-logo" aria-label="NextLore - início">
+            <img src="img/Logotipo.webp" alt="NextLore">
+        </a>
+        <h2>CADASTRAR JOGOS</h2>
+        <a href="index.html" class="btn-back">Voltar</a>
+        <a href="biblioteca.html" class="btn-fourth">Meus Jogos</a>
+    </header>
+
+    <main>
+        <form method="post" action="#" enctype="multipart/form-data">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nome">Nome do Jogo</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Ex: GTA VI, League of Legends...">
+                </div>
+
+                <div class="form-group">
+                    <label for="genero">Gênero</label>
+                    <input type="text" id="genero" name="genero" required placeholder="Ex: Ação, Aventura...">
+                </div>
+
+                <div class="form-group">
+                    <label for="empresa">Empresa</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Ex: Riot Games, Rockstar...">
+                </div>
+
+                <div class="form-group">
+                    <label for="url">URL do Jogo</label>
+                    <input type="url" id="url" name="url" required placeholder="Cole a URL do jogo">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="imagem">Capa do Jogo</label>
+                    <input type="file" id="imagem" name="imagem" accept="image/*">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="descricao">Descrição</label>
+                    <textarea id="descricao" name="descricao" placeholder="Escreva sobre o jogo (opcional)."></textarea>
+                </div>
+
+                <div class="form-actions full-width">
+                    <button type="submit" class="btn-secundary">CADASTRAR</button>
+                </div>
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>

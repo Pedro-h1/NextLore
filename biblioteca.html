@@ -1,0 +1,106 @@
+<!doctype html>
+<!-- Versão estática de demonstração; a biblioteca conectada ao banco é biblioteca.php. -->
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Next Lore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="pagina-cadastrar pagina-biblioteca">
+    <header class="page-header">
+        <!-- Identidade visual compartilhada entre as páginas do sistema. -->
+        <a href="index.html" class="brand-logo" aria-label="NextLore - início">
+            <img src="img/Logotipo.webp" alt="NextLore">
+        </a>
+        <h2>MEUS JOGOS</h2>
+        <!-- Voltar ao menu -->
+        <a href="index.html" class="btn-fifth">Voltar</a>
+
+        <!-- Adicionar novo jogo -->
+        <a href="instalar.html" class="btn-fourth">Novo Jogo</a>
+    </header>
+
+    <!-- ========== FILTROS ==========
+  Nesta fase eles só aparecem (não filtram de verdade).
+  method="get": na Sprint 2 o que a pessoa escolher vai aparecer no endereço
+    -->
+    <div class="filters">
+        <form method="get" class="filter-form" action="#">
+            <div class="filter-group">
+                <div class="filter-item">
+                    <label for="nome">Nome do Jogo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Pesquisar..." />
+                </div>
+
+                <div class="filter-item">
+                    <label for="genero">Gênero</label>
+                    <!-- o select é uma lista para o usuário escolher uma opção. -->
+                    <select name="genero" id="genero">
+                        <option value="">Todos</option>
+                        <option value="1">Ação</option>
+                        <option value="2">Aventura</option>
+                        <option value="3">RPG</option>
+                        <option value="4">Estratégia</option>
+                        <option value="5">FPS</option>
+                        <option value="6">Battle Royale</option>
+                        <option value="7">MOBA</option>
+                        <option value="8">Simulação</option>
+                        <option value="9">Puzzle</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Área do botão de filtrar -->
+            <div class="filter-actions">
+                <button type="submit" class="btn-primary">Filtrar</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Tabela de meus jogos -->
+
+    <section class="biblioteca">
+        <h1>BIBLIOTECA</h1>
+
+        <!-- Criando tabela -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <!-- Cabeçalho da tabela -->
+                    <tr>
+                        <th>Capa</th>
+                        <th>Nome</th>
+                        <th>Gêneros</th>
+                        <th>Jogar</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Corpo da tabela -->
+                    <tr>
+                        <td class="game-cover">
+                            <img src="img/valorant.png" alt="Capa de Valorant" />
+                        </td>
+                        <td>Valorant</td>
+                        <td>FPS</td>
+                        <td class="game-actions" colspan="2">
+                            <div class="game-action-buttons">
+                                <a href="https://playvalorant.com/" target="_blank" rel="noopener noreferrer"
+                                    class="botao-jogar">Jogar</a>
+                                <a href="#" class="btn-delete">Excluir</a>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</body>
+
+</html>
